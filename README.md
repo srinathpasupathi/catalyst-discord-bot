@@ -1,8 +1,10 @@
 # Discord slash command bot on Catalyst by Zoho
 
-A Discord bot with a `/remind` command that runs on serverless functions of [Catalyst by Zoho](https://catalyst.zoho.com/). It gets its commands over HTTP, so there is no gateway connection and no process that has to run all the time.
+A Discord bot with a `/remind` command that runs on functions of [Catalyst by Zoho](https://catalyst.zoho.com/). It gets its commands over HTTP, so there is no gateway connection and no process that has to run all the time.
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
+
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
 
 **Not tested with Discord.** No real Discord app, server or token was used. The Discord side follows the public docs, which are linked where they matter, and was run against a small stand-in. See [Status](#status).
 
