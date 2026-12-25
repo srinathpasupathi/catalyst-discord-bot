@@ -105,6 +105,8 @@ Git ignores both copies.
 
 ### 5. Deploy
 
+The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
+
 ```bash
 catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
 npm run setup
@@ -112,7 +114,7 @@ npm test
 catalyst deploy --only functions:discord_command,functions:discord_worker
 ```
 
-Keep the existing `catalyst.json` if the CLI asks.
+Check afterwards that the content of `catalyst.json` is unchanged.
 
 ### 6. Create the cron
 

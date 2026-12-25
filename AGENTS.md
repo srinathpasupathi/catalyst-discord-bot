@@ -25,7 +25,7 @@ Discord slash command bot on Catalyst by Zoho, over HTTP interactions. Two Node 
 - The SDK can send a write again after a connection error, so `DUPLICATE_VALUE` can be about your own row. Read the row and compare `run_id`.
 - A SELECT returns at most 300 rows by default. Repeat a ZCQL DELETE until it reports 0 rows.
 - Whole numbers come back as text, and rows as `{ TableName: {...} }`.
-- SDK calls have no timeout. A job may run for 15 minutes, and one that hangs is retried late, so `inTime` ends it earlier.
+- SDK calls have no timeout. By default, a job may run for 15 minutes, and one that hangs is retried late, so `inTime` ends it earlier.
 
 ## Discord rules this code relies on
 
