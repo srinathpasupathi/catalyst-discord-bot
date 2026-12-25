@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "discord_worker",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "DISCORD_APPLICATION_ID": "replace-me",
+      "DISCORD_BOT_TOKEN": "replace-me"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

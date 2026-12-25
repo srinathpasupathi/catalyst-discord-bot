@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "discord_command",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "DISCORD_APPLICATION_ID": "replace-me",
+      "DISCORD_PUBLIC_KEY": "replace-me",
+      "DISCORD_GUILD_IDS": "replace-me",
+      "JOB_POOL": "discord_jobs"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["discord_command", "discord_worker"],
+    "ignore": []
+  }
+}

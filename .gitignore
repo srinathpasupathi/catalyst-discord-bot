@@ -1,0 +1,10 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# These have your settings and secrets in them
+functions/*/catalyst-config.json
+# Made by npm run send
+test-key.pem

@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-discord-bot",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/discord_command && npm ci --prefix functions/discord_worker",
+    "test": "node --test test/*.test.js",
+    "register": "node scripts/register-command.js",
+    "send": "node test/send.js"
+  }
+}
